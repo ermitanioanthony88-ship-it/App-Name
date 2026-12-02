@@ -1,2 +1,2 @@
-# App-Name
+# App-name
 My app features
